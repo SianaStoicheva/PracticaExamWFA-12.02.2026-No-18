@@ -1,0 +1,22 @@
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\bin\Debug\PraktikalExam.exe.config
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\bin\Debug\PraktikalExam.exe
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\bin\Debug\PraktikalExam.pdb
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.csproj.AssemblyReference.cache
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.Form1.resources
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.Properties.Resources.resources
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.csproj.GenerateResource.cache
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.csproj.CoreCompileInputs.cache
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.exe
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.pdb
+C:\Users\STUDENTS-1212-14\Desktop\Siana 11a\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.exe.config
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\bin\Debug\PraktikalExam.exe.config
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\bin\Debug\PraktikalExam.exe
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\bin\Debug\PraktikalExam.pdb
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.csproj.AssemblyReference.cache
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.exe.config
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.Form1.resources
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.Properties.Resources.resources
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.csproj.GenerateResource.cache
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.exe
+C:\Users\lenovo\Downloads\PracticaExamWFA-12.02.2026-No-18-main\PracticaExamWFA-12.02.2026-No-18-main\PraktikalExamWFA-No_18_12.02.2026\PraktikalExam\obj\Debug\PraktikalExam.pdb
